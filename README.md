@@ -189,7 +189,7 @@ On a computer, Discoveries, the Spaceship showroom, the Outfit Showcase and The 
 
 ## <img src="docs/readme/arena.svg" width="28" alt=""> Missions
 
-**Campaigns** (phases of missions) and standalone **missions**, each with a difficulty from ★ to ★★★★★. Play them in the game, then prove each mission in the app:
+**Campaigns** (phases of missions) and standalone **missions**, each with a difficulty from ★ to ★★★★★. Intro videos play full screen. Each mission opens on its own **mission screen**: a briefing that decodes and types itself out (the title is read aloud; **Skip** shows it all), then the check. When it passes you see **MISSION COMPLETED** with **Next mission**. Play them in the game, then prove each mission in the app:
 
 | | |
 |---|---|
