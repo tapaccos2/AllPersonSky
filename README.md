@@ -83,6 +83,7 @@ Tabs: Exosuit · Starship · Corvette · Multi-tool · Freighter · Exocraft
 
 <img src="docs/readme/flow-tech.svg" alt="1 screenshot, or scan live, 2 the grid is found and read, 3 tap ? slots to name them, 4 read the analysis, 5 apply moves and save" width="500">
 
+- **From your logbook** (signed in): your exosuit, ships, corvettes and multi-tools that have their technology (read from your save by the PC companion, or from a screenshot on their logbook page) open straight in the grid, with the ship's type, class and class bonuses.
 - **Upload a screenshot**: the grid is found and read by itself. If it landed in the wrong place, **Adjust the frame** and read again.
 - **Scan live with a camera**: point this device's camera, or [your phone's](#scan-with-your-phone), at the inventory's Technology grid, then **Use this reading**.
 - For the frame: set how many **rows** and **columns** the screenshot shows. The frame starts where you last put it for that inventory (same size, rows and columns), so screenshots from the same screen need no dragging.
