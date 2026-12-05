@@ -53,7 +53,7 @@ Some guides show only when you're signed in.
 | <img src="docs/readme/arena.svg" width="40" alt=""> | **Creature Arena** | Best creature types against each opponent |
 | <img src="docs/readme/circuit.svg" width="40" alt=""> | **Circuit Tester** | Build base circuits from switches and logic parts, then test them |
 | <img src="docs/readme/corvette.svg" width="40" alt=""> | **Corvette parts** | Every corvette part: picture, family, what it does, its bonuses; search, filter and sort |
-| <img src="docs/readme/tech.svg" width="40" alt=""> | **Tech optimisation** | Checks your tech grid layout and suggests moves |
+| <img src="docs/readme/tech.svg" width="40" alt=""> | **Tech optimisation** | Reads your tech grid and plans the best layout |
 
 Every tab has its own link, so you can bookmark or share it.
 
@@ -85,7 +85,8 @@ Tabs: Exosuit · Starship · Corvette · Multi-tool · Freighter · Exocraft
 
 - **From your logbook** (signed in): your exosuit, ships, corvettes and multi-tools that have their technology (read from your save by the PC companion, or from a screenshot on their logbook page) open straight in the grid, with the ship's type, class and class bonuses.
 - **Upload a screenshot**: the grid is found and read by itself. If it landed in the wrong place, **Adjust the frame** and read again.
-- **Scan live with a camera**: point this device's camera, or [your phone's](#scan-with-your-phone), at the inventory's Technology grid, then **Use this reading**.
+- **Scan with a camera**: point this device's camera, or [your phone's](#scan-with-your-phone), at the inventory's Technology grid, then **Use this reading**.
+- **Planning**: once every slot is named, the grid opens in the same planner as your logbook. Choose a priority and press **Best layout**, or drag techs (right-click or long-press for more). **Layout** shows the figures and the change beside each; **Detailed stats** shows the rest and what to change. **Save** keeps the planned layout. To pick techs again, press the pencil (**Change slots**).
 - For the frame: set how many **rows** and **columns** the screenshot shows. The frame starts where you last put it for that inventory (same size, rows and columns), so screenshots from the same screen need no dragging.
 - Tech is shown with the game's own icons, as in your inventory (here and on your ships', multi-tools' and exosuit's logbook pages).
 - Icons you name are remembered on this device. Icons the app team names are recognised for everyone, on any ship.
