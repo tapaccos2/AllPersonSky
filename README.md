@@ -119,7 +119,7 @@ Private to you (unless you share a record); needs you to be signed in.
 
 <img src="docs/readme/logbook-map.svg" alt="A system holds planets and space stations; a planet holds bases and points of interest" width="440">
 
-**Diary** (Logbook → Diary): your logbook day by day. Everything you add (systems, planets, bases, ships …) shows on the day you added it, month by month with a count of each; a batch added together (an import) is one line you can open. Write your own notes for any day, and edit or delete them; filter to show only some kinds. Found something long before you added it (an import from your save, a batch of old screenshots)? Press the calendar button on it, or on a whole batch, and pick the day you really found it; companions read from your save already show on the day you adopted them.
+**Diary** (Logbook → Diary): your logbook day by day. Everything you add (systems, planets, bases, ships …) shows on the day you added it, month by month with a count of each; a batch added together (an import) is one line you can open. Write your own notes for any day, and edit or delete them; filter to show only some kinds. Found something long before you added it (an import from your save, a batch of old screenshots)? Press the calendar button on it, or on a whole batch, and pick the day you really found it; with the PC companion, records from your save show on the day the save says you found them (systems and planets from its discovery records, bases from when they were last changed, companions on the day you adopted them).
 
 | | |
 |---|---|
