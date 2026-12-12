@@ -208,7 +208,11 @@ Outfits other travellers have shared from **Logbook → Outfits**: their picture
 
 Companions other travellers have shared from **Logbook → Companions**: their pictures, species, native climate, personality and where to find their species. Filter by native climate or show **Triple S only**, sort by newest, top rated or most comments, or search. Signed in, you can **rate** a companion and **comment** on it.
 
-On a computer, Discoveries, the Spaceship showroom, the Outfit Showcase and The Zoo are together under **Pathfinders** in the side menu; on a phone they're under **More**.
+## <img src="docs/readme/heroes.svg" width="28" alt=""> Bounty Board
+
+Looking for something? Post a **bounty**: say what you want ("a paradise planet with a portal near the core", "someone to try my puzzle base"), which kind of record answers it (a planet, base, ship …, or anything) and, if you like, which galaxy. Other travellers answer with a record from their own logbook (answering shares it), and the board checks each answer: right kind, right galaxy, a portal address, a picture. When one is what you wanted, press **This solved it**; whoever answered gets the credit in **Top hunters**. Close a bounty nobody solved, open it again, edit or delete it; report one that's wrong.
+
+On a computer, Discoveries, the Spaceship showroom, the Outfit Showcase, The Zoo and the Bounty Board are together under **Pathfinders** in the side menu; on a phone they're under **More**.
 
 ## <img src="docs/readme/arena.svg" width="28" alt=""> Missions
 
