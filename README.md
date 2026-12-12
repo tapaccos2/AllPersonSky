@@ -110,6 +110,7 @@ Tap the round **microphone button** at the bottom right of any page (or open Too
 - Works in English, French and Spanish (item names stay in English). You can always **type** instead; it's the only way in Firefox.
 - ATLAS answers out loud and on screen. **Voice on/off**, **ATLAS (echo)** or **Plain**, and **Speed** are on the page, and remembered on your device.
 - A headset microphone helps a lot: game sound from the TV causes most mistakes.
+- **“Hey ATLAS”** (optional): turn it on with the ear button on the Ask ATLAS page. While the page is open, say *“Hey ATLAS”* (or *“Okay ATLAS”*; in French *« Dis ATLAS »*, in Spanish *«Oye ATLAS»*), wait for the tone, then ask, with no button to press. The first time it downloads a small speech model (about 30 MB) that listens for those words on your device only; nothing is sent anywhere.
 - In Chrome on a computer you can download a speech pack (about 60 MB) so listening happens on your device. Otherwise your browser's speech service turns your voice into text (Google's in Chrome). The app never keeps your voice or your questions.
 
 ## <img src="docs/readme/logbook.svg" width="28" alt=""> Logbook
@@ -117,6 +118,8 @@ Tap the round **microphone button** at the bottom right of any page (or open Too
 Private to you (unless you share a record); needs you to be signed in.
 
 <img src="docs/readme/logbook-map.svg" alt="A system holds planets and space stations; a planet holds bases and points of interest" width="440">
+
+**Diary** (Logbook → Diary): your logbook day by day. Everything you add (systems, planets, bases, ships …) shows on the day you added it, month by month with a count of each; a batch added together (an import) is one line you can open. Write your own notes for any day, and edit or delete them; filter to show only some kinds.
 
 | | |
 |---|---|
